@@ -227,14 +227,6 @@ export default function RootLayout({
     <html lang="ar" dir="rtl" className={`dark scroll-smooth ${tajawal.variable}`}>
       <head>
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
-        <meta
-          name="description"
-          content="شركة دورتمون تقدم تكسير حمامات في مصر، تكسير مطابخ، تكسير بيوت، هدم منازل، تشوين رملة وأسمنت وسن، وتوريد عمالة مدربة في القاهرة وجميع محافظات مصر. info@dortmun.site | 01029046651"
-        />
-        <meta
-          name="keywords"
-          content="تكسير حمامات في مصر، تكسير مطابخ في مصر، تكسير بيوت في مصر، شركة دورتمون للتكسير، دورتمون لتوريد العمالة، عمال تشوين رملة، عمال تشوين في مصر، تكسير حوائط، هدم منازل، تشوين رملة وأسمنت"
-        />
         <meta name="author" content="شركة دورتمون للمقاولات والتوريدات" />
         <link rel="icon" href="/icon.svg" type="image/svg+xml" />
         <link rel="shortcut icon" href="/logo.svg" type="image/svg+xml" />

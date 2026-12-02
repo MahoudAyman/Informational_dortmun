@@ -316,6 +316,47 @@ export default function ServicesPage() {
             ))}
         </div>
 
+        {/* ───────── SERVICE DETAIL PAGES ───────── */}
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-24">
+          <SectionTitle
+            title={lang === 'ar' ? 'صفحات الخدمات بالتفصيل' : 'Service Detail Pages'}
+            subtitle={lang === 'ar' ? 'كل خدمة لها صفحة خاصة بالتفاصيل والأسئلة الشائعة وطلب عرض السعر' : 'Every service has its own page with details, FAQs, and a quote request'}
+          />
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-10">
+            {[
+              { href: '/takseer-hammamat', title: lang === 'ar' ? 'تكسير حمامات' : 'Bathroom Demolition', desc: lang === 'ar' ? 'تجريد وتكسير الحمام حتى الطوب الأحمر، وتسليمه جاهزاً للتشطيب.' : 'Full bathroom stripping down to red brick, ready for finishing.' },
+              { href: '/takseer-matabekh', title: lang === 'ar' ? 'تكسير مطابخ' : 'Kitchen Demolition', desc: lang === 'ar' ? 'تجريد وتكسير المطبخ القديم، مع تكسير حوائط وتوسيع.' : 'Old kitchen stripping, wall breaking and room enlargement.' },
+              { href: '/takseer-seramik', title: lang === 'ar' ? 'تكسير سيراميك' : 'Tile Demolition', desc: lang === 'ar' ? 'تكسير سيراميك الحوائط والأرضيات وتشييله.' : 'Wall and floor tile removal and hauling.' },
+              { href: '/hadm-takseer-buyoot', title: lang === 'ar' ? 'هدم وتكسير بيوت' : 'House Demolition', desc: lang === 'ar' ? 'هدم كامل للبيوت والفلل مع تأمين الموقع وتنظيفه.' : 'Full house and villa teardown with site safety and cleanup.' },
+              { href: '/ommal-takseer', title: lang === 'ar' ? 'عمال تكسير' : 'Demolition Workers', desc: lang === 'ar' ? 'عمال تكسير مدربون على الهيلتي والكمبروسر.' : 'Trained breaker crews skilled in jackhammers and compressors.' },
+              { href: '/ommal-tashween', title: lang === 'ar' ? 'عمال تشوين' : 'Hoisting Workers', desc: lang === 'ar' ? 'عمال تشوين رملة وأسمنت للأدوار العليا بالأوناش.' : 'Sand and cement hoisting crews for high floors.' },
+              { href: '/tashween-ramla-asmant', title: lang === 'ar' ? 'تشوين رملة وأسمنت' : 'Sand & Cement Hoisting', desc: lang === 'ar' ? 'رملة مغسولة وأسمنت بورتلاندي وسن، مع رفع بالأوناش.' : 'Washed sand, Portland cement and aggregate, crane-hoisted.' },
+              { href: '/nadafat-mawaqe', title: lang === 'ar' ? 'نظافة مواقع ورفع أنقاض' : 'Site Cleanup & Rubble Removal', desc: lang === 'ar' ? 'رفع الردش بسيارات مرخصة وتسليم الموقع نظيفاً.' : 'Licensed rubble hauling and turnkey clean handover.' },
+              { href: '/saer-takseer-seramik', title: lang === 'ar' ? 'سعر تكسير سيراميك' : 'Tile Demolition Cost', desc: lang === 'ar' ? 'عوامل سعر تكسير السيراميك، والمعاينة المجانية قبل تحديد السعر.' : 'What sets tile demolition cost, with a free inspection first.' },
+              { href: '/saer-takseer-heetan', title: lang === 'ar' ? 'سعر تكسير حيطان' : 'Wall Demolition Cost', desc: lang === 'ar' ? 'عوامل سعر تكسير الحيطان، والفحص الهندسي قبل تحديد السعر.' : 'What sets wall demolition cost, with an engineering check first.' },
+            ].map((service) => (
+              <Link
+                key={service.href}
+                href={service.href}
+                title={service.title}
+                aria-label={service.title}
+                className="group block rounded-3xl p-6 bg-slate-50 dark:bg-[#0d1f3c] border border-slate-200 dark:border-white/10 hover:border-[#D4A843] dark:hover:border-[#D4A843]/60 shadow-xl hover:-translate-y-1 transition-all duration-300"
+              >
+                <h3 className="text-lg font-black mb-2 text-slate-900 dark:text-white group-hover:text-[#D4A843] transition-colors">
+                  {service.title}
+                </h3>
+                <p className="text-sm leading-relaxed text-slate-600 dark:text-gray-300">
+                  {service.desc}
+                </p>
+                <span className="inline-flex items-center gap-2 mt-4 text-xs font-black text-[#D4A843]">
+                  {lang === 'ar' ? 'اعرف المزيد واطلب عرض سعر' : 'Learn more & request a quote'}
+                  <span aria-hidden="true">←</span>
+                </span>
+              </Link>
+            ))}
+          </div>
+        </div>
+
         {/* ───────── BEFORE / AFTER SLIDER SECTION ───────── */}
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-24">
           <SectionTitle

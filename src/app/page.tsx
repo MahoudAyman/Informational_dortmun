@@ -358,7 +358,7 @@ export default function HomePage() {
               className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12"
             >
               <a
-                href="https://wa.me/201029046651?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%B4%D8%B1%D9%83%D8%A9%20%D8%AF%D9%88%D8%B1%D8%AA%D9%85%D9%88%D9%86%20%D8%A3%D8%B1%D9%8A%D8%A8%20%D8%B9%D8%B1%D8%B6%20%D9%81%D9%84%D8%AA%D9%83%D8%B3%D9%8A%D8%B1%20%D9%81%D9%84%D8%AD%D9%85%D8%A7%D9%87%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%AF%20%D8%A7%D9%84%D8%AA%D8%B4%D9%88%D9%8A%D9%86%20%D9%88%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%84%20%D8%A7%D9%84%D9%85%D9%85%D8%A9%20%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AA%D8%83%D8%B9%D8%A7%D8%AA"
+                href="https://wa.me/201029046651?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%B4%D8%B1%D9%83%D8%A9%20%D8%AF%D9%88%D8%B1%D8%AA%D9%85%D9%88%D9%86%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D9%81%D9%84%D8%AA%D9%83%D8%B3%D9%8A%D8%B1%20%D9%81%D9%84%D8%AD%D9%85%D8%A7%D9%87%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%AF%20%D8%A7%D9%84%D8%AA%D8%B4%D9%88%D9%8A%D9%86%20%D9%88%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%84%20%D8%A7%D9%84%D9%85%D9%85%D8%A9%20%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AA%D8%B9%D8%A7%D8%AA"
                 target="_blank"
                 rel="noopener noreferrer"
                 title={lang === 'ar' ? 'طلب عرض سعر لتكسير حمامات ومطابخ وبيوت' : 'Request a quote for bathroom, kitchen and house demolition'}
@@ -492,6 +492,49 @@ export default function HomePage() {
                 </motion.div>
               ))}
             </motion.div>
+          </div>
+        </section>
+
+        <section className="py-20 md:py-28 bg-slate-50 dark:bg-[#0d1f3c]/60 border-y border-slate-200 dark:border-white/5 transition-colors duration-300">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <SectionTitle
+              title={lang === 'ar' ? 'خدماتنا بالتفصيل' : 'Our Services in Detail'}
+              subtitle={lang === 'ar' ? 'صفحات مخصصة لكل خدمة وأسعارها: التكسير، التشوين، العمالة، والنظافة' : 'Dedicated pages for every service and its pricing: demolition, hoisting, labor, and cleanup'}
+            />
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-14">
+              {[
+                { href: '/takseer-hammamat', title: lang === 'ar' ? 'تكسير حمامات' : 'Bathroom Demolition', desc: lang === 'ar' ? 'تجريد وتكسير الحمام حتى الطوب الأحمر، وتسليمه جاهزاً للتشطيب.' : 'Full bathroom stripping down to red brick, ready for finishing.' },
+                { href: '/takseer-matabekh', title: lang === 'ar' ? 'تكسير مطابخ' : 'Kitchen Demolition', desc: lang === 'ar' ? 'تجريد وتكسير المطبخ القديم، مع تكسير حوائط وتوسيع.' : 'Old kitchen stripping, wall breaking and room enlargement.' },
+                { href: '/takseer-seramik', title: lang === 'ar' ? 'تكسير سيراميك' : 'Tile Demolition', desc: lang === 'ar' ? 'تكسير سيراميك الحوائط والأرضيات وتشييله.' : 'Wall and floor tile removal and hauling.' },
+                { href: '/hadm-takseer-buyoot', title: lang === 'ar' ? 'هدم وتكسير بيوت' : 'House Demolition', desc: lang === 'ar' ? 'هدم كامل للبيوت والفلل مع تأمين الموقع وتنظيفه.' : 'Full house and villa teardown with site safety and cleanup.' },
+                { href: '/ommal-takseer', title: lang === 'ar' ? 'عمال تكسير' : 'Demolition Workers', desc: lang === 'ar' ? 'عمال تكسير مدربون على الهيلتي والكمبروسر.' : 'Trained breaker crews skilled in jackhammers and compressors.' },
+                { href: '/ommal-tashween', title: lang === 'ar' ? 'عمال تشوين' : 'Hoisting Workers', desc: lang === 'ar' ? 'عمال تشوين رملة وأسمنت للأدوار العليا بالأوناش.' : 'Sand and cement hoisting crews for high floors.' },
+                { href: '/tashween-ramla-asmant', title: lang === 'ar' ? 'تشوين رملة وأسمنت' : 'Sand & Cement Hoisting', desc: lang === 'ar' ? 'رملة مغسولة وأسمنت بورتلاندي وسن، مع رفع بالأوناش.' : 'Washed sand, Portland cement and aggregate, crane-hoisted.' },
+                { href: '/nadafat-mawaqe', title: lang === 'ar' ? 'نظافة مواقع ورفع أنقاض' : 'Site Cleanup & Rubble Removal', desc: lang === 'ar' ? 'رفع الردش بسيارات مرخصة وتسليم الموقع نظيفاً.' : 'Licensed rubble hauling and turnkey clean handover.' },
+                { href: '/saer-takseer-seramik', title: lang === 'ar' ? 'سعر تكسير سيراميك' : 'Tile Demolition Cost', desc: lang === 'ar' ? 'عوامل سعر تكسير السيراميك، والمعاينة المجانية قبل تحديد السعر.' : 'What sets tile demolition cost, with a free inspection first.' },
+                { href: '/saer-takseer-heetan', title: lang === 'ar' ? 'سعر تكسير حيطان' : 'Wall Demolition Cost', desc: lang === 'ar' ? 'عوامل سعر تكسير الحيطان، والفحص الهندسي قبل تحديد السعر.' : 'What sets wall demolition cost, with an engineering check first.' },
+              ].map((service) => (
+                <Link
+                  key={service.href}
+                  href={service.href}
+                  title={service.title}
+                  aria-label={service.title}
+                  className="group block rounded-3xl p-6 sm:p-8 transition-all duration-500 overflow-hidden h-full border bg-white dark:bg-[#0d1f3c] border-slate-200 dark:border-white/10 hover:border-[#D4A843] dark:hover:border-[#D4A843]/60 shadow-lg hover:shadow-2xl hover:shadow-[#D4A843]/15 hover:-translate-y-1"
+                >
+                  <h3 className="text-xl font-black mb-3 text-[#0a1628] dark:text-white group-hover:text-[#D4A843] dark:group-hover:text-[#D4A843] transition-colors">
+                    {service.title}
+                  </h3>
+                  <p className="text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+                    {service.desc}
+                  </p>
+                  <span className="inline-flex items-center gap-2 mt-5 text-xs sm:text-sm font-black text-[#D4A843]">
+                    {lang === 'ar' ? 'اعرف المزيد واطلب عرض سعر' : 'Learn more & request a quote'}
+                    <span aria-hidden="true">←</span>
+                  </span>
+                </Link>
+              ))}
+            </div>
           </div>
         </section>
 
