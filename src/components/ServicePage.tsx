@@ -43,6 +43,60 @@ const AREA_SERVED = [
   'جميع محافظات مصر',
 ];
 
+// كل صفحات الخدمات العشر — النصوص منسوخة حرفياً من بلوك «خدماتنا بالتفصيل» في الصفحة الرئيسية.
+const ALL_SERVICES: { href: string; title: string; desc: string }[] = [
+  {
+    href: '/takseer-hammamat',
+    title: 'تكسير حمامات',
+    desc: 'تجريد وتكسير الحمام حتى الطوب الأحمر، وتسليمه جاهزاً للتشطيب.',
+  },
+  {
+    href: '/takseer-matabekh',
+    title: 'تكسير مطابخ',
+    desc: 'تجريد وتكسير المطبخ القديم، مع تكسير حوائط وتوسيع.',
+  },
+  {
+    href: '/takseer-seramik',
+    title: 'تكسير سيراميك',
+    desc: 'تكسير سيراميك الحوائط والأرضيات وتشييله.',
+  },
+  {
+    href: '/hadm-takseer-buyoot',
+    title: 'هدم وتكسير بيوت',
+    desc: 'هدم كامل للبيوت والفلل مع تأمين الموقع وتنظيفه.',
+  },
+  {
+    href: '/ommal-takseer',
+    title: 'عمال تكسير',
+    desc: 'عمال تكسير مدربون على الهيلتي والكمبروسر.',
+  },
+  {
+    href: '/ommal-tashween',
+    title: 'عمال تشوين',
+    desc: 'عمال تشوين رملة وأسمنت للأدوار العليا بالأوناش.',
+  },
+  {
+    href: '/tashween-ramla-asmant',
+    title: 'تشوين رملة وأسمنت',
+    desc: 'رملة مغسولة وأسمنت بورتلاندي وسن، مع رفع بالأوناش.',
+  },
+  {
+    href: '/nadafat-mawaqe',
+    title: 'نظافة مواقع ورفع أنقاض',
+    desc: 'رفع الردش بسيارات مرخصة وتسليم الموقع نظيفاً.',
+  },
+  {
+    href: '/saer-takseer-seramik',
+    title: 'سعر تكسير سيراميك',
+    desc: 'عوامل سعر تكسير السيراميك، والمعاينة المجانية قبل تحديد السعر.',
+  },
+  {
+    href: '/saer-takseer-heetan',
+    title: 'سعر تكسير حيطان',
+    desc: 'عوامل سعر تكسير الحيطان، والفحص الهندسي قبل تحديد السعر.',
+  },
+];
+
 export default function ServicePage({
   slug,
   serviceName,
@@ -272,6 +326,29 @@ export default function ServicePage({
                 كل خدمات دورتمون
               </Link>
             </p>
+          </section>
+
+          {/* All services */}
+          <section className="mb-10">
+            <h2 className="text-2xl sm:text-3xl font-black mb-6 text-slate-900 dark:text-white">
+              كل خدمات دورتمون
+            </h2>
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              {ALL_SERVICES.filter((s) => s.href !== `/${slug}`).map((s) => (
+                <Link
+                  key={s.href}
+                  href={s.href}
+                  className="block bg-white dark:bg-[#0d1f3c] border border-slate-200 dark:border-white/10 rounded-2xl p-5 hover:border-[#D4A843] transition-all"
+                >
+                  <span className="block font-black text-slate-900 dark:text-white mb-2">
+                    {s.title}
+                  </span>
+                  <span className="block text-sm text-slate-600 dark:text-gray-300 leading-relaxed">
+                    {s.desc}
+                  </span>
+                </Link>
+              ))}
+            </div>
           </section>
 
           {/* Trust line */}

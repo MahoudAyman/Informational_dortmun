@@ -348,6 +348,40 @@ export default function PrivacyPage() {
                 </div>
               </div>
             </motion.div>
+
+            {/* Services links — كل خدمات دورتمون */}
+            <div className="bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 rounded-3xl p-6 sm:p-8 shadow-sm">
+              <h2 className="text-xl sm:text-2xl font-black text-slate-900 dark:text-white mb-2">
+                {lang === 'ar' ? 'خدمات دورتمون' : 'Dortmun Services'}
+              </h2>
+              <p className="text-sm text-slate-600 dark:text-gray-300 leading-relaxed mb-5">
+                {lang === 'ar'
+                  ? 'صفحات مخصصة لكل خدمة وأسعارها: التكسير، التشوين، العمالة، والنظافة.'
+                  : 'Dedicated pages for every service and its pricing: demolition, hoisting, labor, and cleanup.'}
+              </p>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                {[
+                  { href: '/takseer-hammamat', label: lang === 'ar' ? 'تكسير حمامات' : 'Bathroom Demolition' },
+                  { href: '/takseer-matabekh', label: lang === 'ar' ? 'تكسير مطابخ' : 'Kitchen Demolition' },
+                  { href: '/takseer-seramik', label: lang === 'ar' ? 'تكسير سيراميك' : 'Tile Demolition' },
+                  { href: '/hadm-takseer-buyoot', label: lang === 'ar' ? 'هدم وتكسير بيوت' : 'House Demolition' },
+                  { href: '/ommal-takseer', label: lang === 'ar' ? 'عمال تكسير' : 'Demolition Workers' },
+                  { href: '/ommal-tashween', label: lang === 'ar' ? 'عمال تشوين' : 'Hoisting Workers' },
+                  { href: '/tashween-ramla-asmant', label: lang === 'ar' ? 'تشوين رملة وأسمنت' : 'Sand & Cement Hoisting' },
+                  { href: '/nadafat-mawaqe', label: lang === 'ar' ? 'نظافة مواقع ورفع أنقاض' : 'Site Cleanup & Rubble Removal' },
+                  { href: '/saer-takseer-seramik', label: lang === 'ar' ? 'سعر تكسير سيراميك' : 'Tile Demolition Cost' },
+                  { href: '/saer-takseer-heetan', label: lang === 'ar' ? 'سعر تكسير حيطان' : 'Wall Demolition Cost' },
+                ].map((service) => (
+                  <Link
+                    key={service.href}
+                    href={service.href}
+                    className="block px-5 py-3.5 rounded-2xl bg-slate-50 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-sm sm:text-base font-bold text-slate-900 dark:text-white hover:border-[#D4A843] hover:text-[#D4A843] transition-all"
+                  >
+                    {service.label}
+                  </Link>
+                ))}
+              </div>
+            </div>
           </div>
         </section>
       </main>
@@ -357,4 +391,3 @@ export default function PrivacyPage() {
     </>
   );
 }
-
